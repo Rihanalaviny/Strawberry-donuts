@@ -1,0 +1,567 @@
+/* reset básico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: radial-gradient(circle at top right, #fbc2eb 0%, #e7dff0 55%, #f8f2ff 100%);
+    color: #2b161a;
+}
+
+/* ---------- PÁGINA INICIAL (INDEX) ---------- */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 10%;
+}
+
+.logo img{
+    height: 100px;
+    object-fit: contain;
+}
+
+.links-menu a{
+    text-decoration: none;
+    color: #47383b;
+    margin-left: 18px;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 7px 18px;
+    border-radius: 20px;
+}
+
+/* Deixando o menu inicial limpo e estático, sem efeitos de hover */
+.links-menu .ativo {
+    background-color: rgba(255,255,255,0.5);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+}
+
+.container-principal{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 10% 70px;
+}
+
+.texto{
+    flex: 1;
+    padding-right: 40px;
+}
+
+.texto h1{
+    font-size: 4.2rem;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    color: #2f1f23;
+}
+
+.frase{
+    max-width: 450px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: #5b4d51;
+    margin-bottom: 35px;
+    font-style: italic;
+}
+
+.botoes{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.botao{
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    padding: 11px 25px;
+    border-radius: 30px;
+    background-color: #ca8aa8;
+    color: white;
+    font-size: .95rem;
+    font-weight: 600;
+}
+
+.mini-donuts img {
+    width: 350px;
+    height: auto;
+    cursor: pointer;
+}
+
+.lado-imagem{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.donut-principal{
+    width: 100%;
+    max-width: 470px;
+}
+
+/* ---------- TELA CADASTRO ---------- */
+.container-cadastro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 50%, #fbc2eb 0%, #e6dee9 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.voltar{
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    text-decoration: none;
+    background-color: #ca8aa8;
+    color: white;
+    padding: 8px 24px;
+    border-radius: 20px;
+    font-size: .9rem;
+    font-weight: bold;
+}
+
+.formulario {
+    background: rgba(255, 255, 255, 0.45); 
+    backdrop-filter: blur(15px);          
+    -webkit-backdrop-filter: blur(15px);
+    padding: 40px 50px;
+    border-radius: 40px;
+    width: 460px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    z-index: 2;
+}
+
+.logo-cadastro{
+    width: 250px;
+    margin-bottom: 8px;
+}
+
+.formulario h2{
+    margin-bottom: 25px;
+    color: #3d2428;
+    font-size: 1.1rem;
+}
+
+.campo-input{
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.campo-input label{
+    display: block;
+    margin-bottom: 6px;
+    font-size: .85rem;
+    font-weight: bold;
+}
+
+.campo-input input{
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    background-color: #e3f4ea;
+    font-size: 1rem;
+}
+
+.btn-confirmar{
+    width: 100%;
+    border: none;
+    margin-top: 15px;
+    padding: 14px;
+    border-radius: 30px;
+    background-color: #ca8aa8;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.imagem-cadastro{
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 40%;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.img-donuts{
+    height: 100vh;
+    width: auto;
+    object-fit: contain;
+}
+
+/* ---------- PÁGINA DE MENU ---------- */
+.topo-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #f7edf1;
+    border-bottom: 1px solid rgba(0,0,0,0.03);
+}
+
+.lado-esquerdo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-menu {
+    background: #e9afcb;
+    border: none;
+    font-size: 1.1rem;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: #3d2428;
+    cursor: pointer;
+}
+
+.pesquisa {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 8px 20px;
+    border-radius: 30px;
+    width: 260px;
+}
+
+.pesquisa span {
+    margin-right: 8px;
+}
+
+.pesquisa input {
+    border: none;
+    outline: none;
+    width: 100%;
+    background: transparent;
+    font-size: 0.95rem;
+}
+
+.lado-direito {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icone {
+    font-size: 1.3rem;
+    cursor: pointer;
+    color: #3d2428;
+    text-decoration: none;
+}
+
+.logo-topo {
+    width: 45px;
+    height: auto;
+}
+
+/* Layout em colunas do Menu */
+.menu-layout-total {
+    display: flex;
+    min-height: calc(100vh - 76px);
+    background-color: #f7edf1;
+}
+
+/* SIDEBAR (Menu lateral esquerdo) */
+.sidebar-menu {
+    width: 240px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-right: 2px solid #eecad7;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.perfil-usuario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.avatar-rosa {
+    width: 45px;
+    height: 45px;
+    background-color: #e9afcb;
+    border-radius: 50%;
+}
+
+.perfil-usuario span {
+    font-size: 0.85rem;
+    color: #3d2428;
+    font-weight: 600;
+}
+
+.links-sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+}
+
+.btn-sidebar {
+    text-decoration: none;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.7);
+    color: #3d2428;
+    padding: 12px;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.btn-sair {
+    text-decoration: none;
+    text-align: center;
+    background-color: #ca8aa8;
+    color: white;
+    padding: 10px;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+/* VITRINE CENTRAL */
+.container-menu {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5% 40px 5%;
+}
+
+.conteudo-menu {
+    max-width: 55%;
+}
+
+.conteudo-menu h1 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 2.5rem;
+    color: #2b4c7e;
+    text-decoration: underline;
+    margin-bottom: 5px;
+}
+
+.conteudo-menu h2 {
+    font-size: 1.6rem;
+    color: #3d2428;
+    margin-bottom: 15px;
+}
+
+.recomendado {
+    display: inline-block;
+    color: #3d2428;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.produtos {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: transparent;
+    border: 2px dashed #d9b8c4;
+    border-radius: 30px;
+    padding: 20px 15px;
+    width: 175px;
+    text-align: center;
+}
+
+.img-card {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 1rem;
+    color: #3d2428;
+    margin-bottom: 5px;
+}
+
+.estrelas {
+    color: #ffca28;
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+}
+
+.nota {
+    display: block;
+    font-size: 0.8rem;
+    color: #7d6c70;
+    margin-bottom: 12px;
+}
+
+.btn-add {
+    background-color: #e9afcb;
+    color: #3d2428;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+/* Estilo do botão "adicionar" dos cards limpo e estático */
+.btn-adicionar {
+    background-color: #e9afcb;
+    color: #3d2428;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.lado-imagem-menu {
+    max-width: 42%;
+}
+
+.img-splash {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* ---------- PÁGINA DO CARRINHO ---------- */
+.container-carrinho {
+    min-height: 100vh;
+    background-color: #f7edf1;
+    padding: 60px 10%;
+    position: relative;
+}
+
+.voltar-carrinho {
+    position: absolute;
+    top: 30px;
+    left: 10%;
+    text-decoration: none;
+    background-color: #ca8aa8;
+    color: white;
+    padding: 8px 24px;
+    border-radius: 20px;
+    font-size: .9rem;
+    font-weight: bold;
+}
+
+.container-carrinho h1 {
+    text-align: center;
+    color: #3d2428;
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+.conteudo-carrinho {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-carrinho {
+    background: white;
+    border-radius: 30px;
+    padding: 20px 35px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.card-carrinho img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.info-carrinho {
+    flex: 1;
+}
+
+.info-carrinho h3 {
+    color: #3d2428;
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+}
+
+.info-carrinho p {
+    color: #6d5b5e;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+.btn-add-carrinho {
+    background-color: #ca8aa8;
+    color: white;
+    border: none;
+    padding: 10px 28px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.resumo-valores {
+    background-color: #e9afcb;
+    border-radius: 20px;
+    padding: 20px 30px;
+    align-self: flex-end;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.resumo-valores p {
+    color: #3d2428;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* ---------- PÁGINA DE CONTATO ---------- */
+.lado-imagem-contato {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end; /* Empurra a pilha de donuts com tudo para a direita */
+    align-items: center;
+    min-height: calc(100vh - 100px);
+}
+
+.lado-imagem-contato img {
+    max-height: 75vh;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
